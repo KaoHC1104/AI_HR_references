@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>企業人力資源管理導入 AI 於勞動權益之觀察與趨勢分析 · 參考文獻</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;600;700&family=Noto+Sans+TC:wght@300;400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#ECEBE4;
+    --surface:#FAF9F5;
+    --surface-2:#F3F2EB;
+    --ink:#21262B;
+    --muted:#6C7178;
+    --faint:#9AA0A4;
+    --accent:#1C5A62;
+    --accent-soft:#2f7a83;
+    --line:#D9D7CC;
+    --line-strong:#C7C5B8;
+    --radius:10px;
+    --maxw:920px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Noto Sans TC",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-weight:400;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px;}
+
+  /* ---------- Hero ---------- */
+  header.hero{
+    border-bottom:1px solid var(--line-strong);
+    padding:64px 0 34px;
+    background:
+      linear-gradient(var(--paper),var(--paper));
+  }
+  .eyebrow{
+    font-family:"Space Mono",monospace;
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:var(--accent);
+    margin:0 0 18px;
+  }
+  h1.title{
+    font-family:"Noto Serif TC",serif;
+    font-weight:700;
+    font-size:clamp(27px,4.6vw,44px);
+    line-height:1.5;
+    letter-spacing:.01em;
+    margin:0 0 20px;
+    max-width:20ch;
+  }
+  .lede{
+    color:var(--muted);
+    font-size:16px;
+    max-width:60ch;
+    margin:0 0 26px;
+  }
+  .meta{
+    font-family:"Space Mono",monospace;
+    font-size:12.5px;
+    color:var(--faint);
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px 20px;
+    border-top:1px solid var(--line);
+    padding-top:18px;
+  }
+  .meta b{color:var(--ink);font-weight:700;}
+
+  /* ---------- Controls ---------- */
+  .controls{
+    position:sticky;top:0;z-index:20;
+    background:rgba(236,235,228,.9);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line-strong);
+    padding:14px 0;
+  }
+  .controls-inner{display:flex;flex-wrap:wrap;gap:12px;align-items:center;}
+  .search{
+    flex:1 1 240px;
+    display:flex;align-items:center;gap:8px;
+    background:var(--surface);
+    border:1px solid var(--line-strong);
+    border-radius:var(--radius);
+    padding:9px 13px;
+  }
+  .search svg{flex:none;color:var(--faint);}
+  .search input{
+    border:0;outline:0;background:transparent;
+    width:100%;font-family:inherit;font-size:15px;color:var(--ink);
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:7px;}
+  .chip{
+    font-family:"Space Mono",monospace;
+    font-size:12.5px;
+    padding:7px 13px;
+    border:1px solid var(--line-strong);
+    border-radius:999px;
+    background:var(--surface);
+    color:var(--muted);
+    cursor:pointer;
+    transition:background .15s,color .15s,border-color .15s;
+  }
+  .chip:hover{border-color:var(--accent);color:var(--accent);}
+  .chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff;}
+  .chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+  /* ---------- Sections ---------- */
+  main{padding:26px 0 90px;}
+  .group{margin-top:46px;}
+  .group:first-child{margin-top:20px;}
+  .group-head{
+    display:flex;align-items:baseline;gap:14px;
+    border-bottom:2px solid var(--ink);
+    padding-bottom:8px;margin-bottom:6px;
+  }
+  .group-num{
+    font-family:"Space Mono",monospace;
+    font-size:13px;font-weight:700;color:var(--accent);
+    letter-spacing:.05em;
+  }
+  .group-title{
+    font-family:"Noto Serif TC",serif;
+    font-weight:600;font-size:20px;margin:0;
+  }
+  .theme{margin-top:26px;}
+  .theme-title{
+    font-family:"Noto Sans TC",sans-serif;
+    font-weight:700;font-size:14px;
+    color:var(--muted);
+    letter-spacing:.02em;
+    display:flex;align-items:center;gap:10px;
+    margin:0 0 12px;
+  }
+  .theme-title::after{content:"";flex:1;height:1px;background:var(--line);}
+  .theme-count{
+    font-family:"Space Mono",monospace;
+    font-size:11.5px;color:var(--faint);font-weight:400;
+  }
+
+  ol.reflist{list-style:none;margin:0;padding:0;counter-reset:ref;}
+  .ref{
+    counter-increment:ref;
+    position:relative;
+    display:block;
+    padding:15px 16px 15px 52px;
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    background:var(--surface);
+    margin-bottom:9px;
+    color:var(--ink);
+    text-decoration:none;
+    font-size:15px;
+    line-height:1.62;
+    transition:border-color .15s,background .15s,transform .06s;
+  }
+  .ref::before{
+    content:counter(ref,decimal-leading-zero);
+    position:absolute;left:16px;top:15px;
+    font-family:"Space Mono",monospace;
+    font-size:12px;color:var(--faint);
+    letter-spacing:.02em;
+  }
+  a.ref:hover{border-color:var(--accent);background:#fff;}
+  a.ref:active{transform:translateY(1px);}
+  a.ref:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+  .ref .src{color:var(--muted);}
+  .ref em{font-style:italic;}
+  .open{
+    display:inline-flex;align-items:center;gap:5px;
+    margin-top:7px;
+    font-family:"Space Mono",monospace;
+    font-size:11.5px;letter-spacing:.03em;
+    color:var(--accent);
+  }
+  .open svg{transition:transform .15s;}
+  a.ref:hover .open svg{transform:translate(2px,-2px);}
+  .nolink{
+    display:inline-block;margin-top:7px;
+    font-family:"Space Mono",monospace;
+    font-size:11px;color:var(--faint);letter-spacing:.03em;
+  }
+
+  .empty{
+    display:none;
+    text-align:center;color:var(--muted);
+    padding:60px 20px;font-size:15px;
+  }
+  .empty.show{display:block;}
+
+  footer{
+    border-top:1px solid var(--line-strong);
+    padding:26px 0 60px;
+    color:var(--faint);
+    font-size:13px;
+  }
+  footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;}
+  footer b{color:var(--muted);font-weight:500;}
+
+  @media (max-width:560px){
+    header.hero{padding:44px 0 26px;}
+    .ref{padding-left:16px;padding-top:34px;}
+    .ref::before{top:13px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Reference Index · 2026</p>
+    <h1 class="title">企業人力資源管理導入 AI 於勞動權益之觀察與趨勢分析</h1>
+    <div class="meta">
+      <span>共 <b id="total">—</b> 筆</span>
+      <span>中文 <b id="zh-count">—</b></span>
+      <span>英文與外文 <b id="en-count">—</b></span>
+      <span>司法案例 <b id="case-count">—</b></span>
+      <span>格式：APA 7th</span>
+    </div>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="wrap controls-inner">
+    <label class="search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      <input id="q" type="search" placeholder="搜尋作者、標題、機構或關鍵字…" autocomplete="off" aria-label="搜尋參考文獻">
+    </label>
+    <div class="chips" role="group" aria-label="依類別篩選">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="zh" aria-pressed="false">中文</button>
+      <button class="chip" data-filter="en" aria-pressed="false">英文</button>
+      <button class="chip" data-filter="case" aria-pressed="false">司法案例</button>
+    </div>
+  </div>
+</div>
+
+<main>
+  <div class="wrap" id="list"></div>
+  <div class="wrap"><p class="empty" id="empty">找不到符合的資料，換個關鍵字試試。</p></div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>企業人力資源管理導入 AI 於勞動權益之觀察與趨勢分析</span>
+    <span><b>參考文獻索引</b> · 依主題整理 · 點擊條目開啟原始來源</span>
+  </div>
+</footer>
+
+<script>
+// group: zh / en / case ; theme: sub-category label
+const GROUPS = [
+  { id:"zh", num:"壹", title:"中文文獻", themes:[
+    { name:"AI 與人力資源管理", items:[
+      { ref:"邱文智（2025）。公部門 AI 人力資源管理的能與不能：詮釋現象學觀點。<em>空大行政學報</em>，（預刊文章），1–32。" },
+      { ref:"陳俊宇（2019）。<em>人工智慧在人力資源功能的應用：台灣實務工作者的觀點</em>〔未出版之碩士論文〕。國立交通大學經營管理研究所。" },
+      { ref:"劉冠瑩（2019）。<em>人資人員對人工智慧運用於人資工作之接受度研究</em>〔未出版之碩士論文〕。南臺科技大學企業管理系人力資源管理研究所。" },
+    ]},
+    { name:"招募甄選與就業歧視", items:[
+      { ref:"104 人力銀行（2026）。<em>2026 人資 F.B.I. 研究報告</em>。", url:"https://blog.104.com.tw/104-fbi-2026-online-recruitment-trend/" },
+      { ref:"洪瑩容（2023）。企業使用人工智慧之聘僱歧視問題研究：兼論對於現行反歧視法制之檢討。<em>興大法學</em>，34，1–75。" },
+      { ref:"姚子琮（2025）。<em>人工智慧應用於聘僱程序所生之歧視風險：人工智慧治理及就業歧視法制之探討</em>〔未出版之碩士論文〕。國立臺北大學法律學系。" },
+    ]},
+    { name:"勞動權益、勞資關係與隱私", items:[
+      { ref:"王皓民（2025）。<em>勞資團體協約演算法管理之法律效力研究</em>〔未出版之碩士論文〕。世新大學法律學系研究所。" },
+      { ref:"王煦棋、侯岳宏、傅柏翔、王士維（2024）。<em>人工智慧應用下之勞動權益保障：就業歧視及勞工隱私權相關權益之影響與政策建議</em>（勞動部 112 年度委託研究報告，計畫編號：PG11212-0059）。財團法人台灣法學基金會。" },
+      { ref:"潘世偉（2024）。數位轉型對勞資關係之影響與因應。<em>台灣勞工季刊</em>，77，4–13。" },
+    ]},
+    { name:"AI 政策、法制與人才", items:[
+      { ref:"數位發展部（2026）。<em>AI 產業人才認定指引</em>。", url:"https://moda.gov.tw/ADI/services/publications/19692" },
+      { ref:"數位發展部（2026）。<em>人工智慧風險分類框架</em>。", url:"https://moda.gov.tw/major-policies/ai/governance/19244" },
+      { ref:"總統府（2026 年 8 月 18 日）。<em>〔人工智慧相關新聞資料〕</em>。", url:"https://www.president.gov.tw/News/40276" },
+    ]},
+    { name:"產業 AI 化、勞動市場與調查", items:[
+      { ref:"全國金融業工會聯合總會（2026）。<em>AI 如何影響金融從業人員</em>。", url:"https://reurl.cc/qa83NE" },
+      { ref:"財團法人人工智慧科技基金會（2026）。<em>2026 台灣產業 AI 化現況與治理危機調查報告</em>。" },
+      { ref:"財團法人人工智慧科技基金會（2026）。<em>臺灣產業 AI 化大調查</em>。", url:"https://aif.tw/event/ai-research/" },
+      { ref:"葉俶禎、黃子君、張媁雯、賴志樫（2020）。以系統性文獻綜述談人工智慧時代下的勞力取代。<em>臺灣東亞學術研究</em>，17（2），25–75。" },
+      { ref:"藝珂集團（2023）。<em>台灣未來勞動力調查報告：人工智慧對當代工作者的挑戰</em>。", url:"https://www.adecco.com/zh-tw/-/media/project/adecco/adeccotw/pdf/1122-ai.pdf" },
+    ]},
+  ]},
+
+  { id:"en", num:"貳", title:"英文及外文文獻", themes:[
+    { name:"AI 基礎、發展與模型／產品動態", items:[
+      { ref:"Anthropic. (2026a). <em>Claude Opus 4.8.</em>", url:"https://www.anthropic.com/news/claude-opus-4-8" },
+      { ref:"Anthropic. (2026b). <em>Claude Sonnet 5.</em>", url:"https://www.anthropic.com/news/claude-sonnet-5" },
+      { ref:"Anthropic. (2026c). <em>Reflect with Claude.</em>", url:"https://www.anthropic.com/news/reflect-with-claude" },
+      { ref:"Anthropic. (2026d). <em>Claude Opus 5.</em>", url:"https://www.anthropic.com/news/claude-opus-5" },
+      { ref:"Anthropic. (2026e). <em>Claude text watermark.</em>", url:"https://www.anthropic.com/news/claude-text-watermark" },
+      { ref:"Google. (2026a). <em>Gemini Omni.</em>", url:"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/" },
+      { ref:"Google. (2026b). <em>Gemini 3.6 Flash, 3.5 Flash-Lite, 3.5 Flash-Cyber.</em>", url:"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/" },
+      { ref:"Google. (2026c). <em>Introducing Gemini 3.7 Flash.</em>", url:"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash/" },
+      { ref:"Google Cloud. (2026). <em>AlphaEvolve is available for everyone.</em>", url:"https://cloud.google.com/blog/products/ai-machine-learning/alphaevolve-is-available-for-everyone" },
+      { ref:"Issakova, A. (2026). <em>LLM ≠ Generative AI ≠ AI Agents ≠ Agentic AI</em> [LinkedIn post].", url:"https://www.linkedin.com/posts/alexissakova_llm-generative-ai-ai-agents-agentic-activity-7374044370486079489-SMqp" },
+      { ref:"OpenAI. (2026a). <em>Introducing GPT-5.5.</em>", url:"https://openai.com/zh-Hant/index/introducing-gpt-5-5/" },
+      { ref:"OpenAI. (2026b). <em>ChatGPT memory: Dreaming V3.</em>", url:"https://openai.com/index/chatgpt-memory-dreaming/" },
+      { ref:"OpenAI. (2026c). <em>GPT-5.6.</em>", url:"https://openai.com/zh-Hant/index/gpt-5-6/" },
+      { ref:"OpenAI. (2026d). <em>Introducing GPT-Live.</em>", url:"https://openai.com/zh-Hant/index/introducing-gpt-live/" },
+      { ref:"OpenAI. (2026e). <em>Previewing Ultrafast.</em>", url:"https://openai.com/index/previewing-ultrafast/" },
+      { ref:"OpenAI. (2026f). <em>Daybreak models are now available on AWS.</em>", url:"https://openai.com/index/daybreak-models-are-now-available-on-aws/" },
+      { ref:"Thakker, Y. (2026). <em>The history of artificial intelligence: From Turing's 1950 test to AGI in 2026.</em> ExplainX.", url:"https://explainx.ai/blog/history-of-artificial-intelligence-1950-2026" },
+    ]},
+    { name:"AI 與人力資源管理及 HR 科技", items:[
+      { ref:"AIHR. (2026). <em>HR priorities 2026: Market signals, strategy shifts, and steps to lead the AI-powered workforce.</em>", url:"https://www.aihr.com/hr-resources/hr-priorities-report/" },
+      { ref:"Berg, J., &amp; Johnston, H. (2025). <em>AI in human resource management: The limits of empiricism</em> (ILO Working Paper No. 154). International Labour Organization.", url:"https://doi.org/10.54394/NMSH7611" },
+      { ref:"Budhwar, P., Chowdhury, S., Wood, G., Aguinis, H., Bamber, G. J., Beltran, J. R., Boselie, P., Cooke, F. L., Decker, S., DeNisi, A., Dey, P. K., Guest, D., Knoblich, A. J., Malik, A., Paauwe, J., Papagiannidis, S., Patel, C., Pereira, V., Ren, S., … Varma, A. (2023). Human resource management in the age of generative artificial intelligence: Perspectives and research directions on ChatGPT. <em>Human Resource Management Journal, 33</em>(3), 606–659." },
+      { ref:"HeroHunt.ai. (2026). <em>LinkedIn Recruiter AI features 2026.</em>", url:"https://www.herohunt.ai/blog/linkedin-recruiter-ai-features-2026/" },
+      { ref:"HR Tech Breakthrough. (2026). <em>HR Tech Breakthrough Awards.</em>", url:"https://hrtechbreakthrough.com/" },
+      { ref:"Jay, S. (2026). <em>9 key benefits of AI in HR: How you can use AI in your role.</em> AIHR.", url:"https://www.aihr.com/blog/benefits-of-ai-in-hr/" },
+      { ref:"McKinsey &amp; Company. (2026). <em>HR Monitor 2026: A turning point for the people function.</em>", url:"https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/hr-monitor" },
+      { ref:"Oracle. (2026). <em>Oracle introduces Fusion agentic applications for HR.</em>", url:"https://www.oracle.com/news/announcement/oracle-introduces-fusion-agentic-applications-for-hr-2026-04-09/" },
+      { ref:"Pereira, V., Hadjielias, E., Christofi, M., &amp; Vrontis, D. (2023). A systematic literature review on the impact of artificial intelligence on workplace outcomes: A multi-process perspective. <em>Human Resource Management Review, 33</em>(1), Article 100857." },
+      { ref:"SAP. (2026). <em>SAP unveils the autonomous enterprise.</em>", url:"https://news.sap.com/2026/05/sap-sapphire-sap-unveils-autonomous-enterprise/" },
+      { ref:"ServiceNow. (2026). <em>Autonomous HR: AI that elevates every role.</em>", url:"https://newsroom.servicenow.com/press-releases/details/2026/Autonomous-HR-AI-That-Elevates-Every-Role/default.aspx" },
+      { ref:"Singh, A., &amp; Pandey, J. (2024). Artificial intelligence adoption in extended HR ecosystems: Enablers and barriers. An abductive case research. <em>Frontiers in Psychology, 14</em>, Article 1339782." },
+      { ref:"Society for Human Resource Management. (2026). <em>The state of AI in HR in 2026: 5 critical insights for CHROs</em> (E. House, Author).", url:"https://www.shrm.org/executive-network/insights/state-of-ai-hr-2026-5-critical-insights-chros" },
+      { ref:"Towe, A. (2026). <em>47 HR AI tools: The ultimate list for HR leaders.</em> AIHR.", url:"https://www.aihr.com/blog/hr-ai-tools/" },
+      { ref:"Workday. (2026). <em>Workday launches new tools for developers to build, connect, and verify AI agents for HR, finance, and IT.</em>", url:"https://newsroom.workday.com/2026-06-02-Workday-Launches-New-Tools-for-Developers-to-Build,-Connect,-and-Verify-AI-Agents-For-HR,-Finance,-and-IT" },
+    ]},
+    { name:"招募甄選、就業歧視與公平性", items:[
+      { ref:"Carter, C. (2024). Why the algorithmic recruiter discriminates: The causal challenges of data-driven discrimination. <em>Maastricht Journal of European and Comparative Law, 31</em>(3), 333–359." },
+      { ref:"Dice. (2025). <em>The trust gap in tech hiring 2025.</em>", url:"https://www.dice.com/hiring/recruitment/reports/trust-gap-in-tech-hiring" },
+      { ref:"Fabris, A., Baranowska, N., Dennis, M. J., Graus, D., Hacker, P., Saldivar, J., Zuiderveen Borgesius, F., &amp; Biega, A. J. (2025). Fairness and bias in algorithmic hiring: A multidisciplinary survey. <em>ACM Transactions on Intelligent Systems and Technology, 16</em>(1), Article 16." },
+      { ref:"Greenhouse. (2026). <em>The 2026 AI in hiring report.</em>", url:"https://cdn.prod.website-files.com/66bf84e70c6fc57dbbe0187e/69837ef69ad1bb87805ab84a_Greenhouse_C005_2026%20AI%20in%20Hiring%20Report_Client%20File.pdf" },
+      { ref:"Naoum, R. F., Szakadáti, T., &amp; Balogh, G. (2026). Artificial intelligence (AI) in human resource management (HRM): A systematic review of its dual impact on diversity, equity, and inclusion (DEI). <em>Management Review Quarterly</em>, 1–72." },
+      { ref:"Pew Research Center. (2023, April 20). <em>AI in hiring and evaluating workers: What Americans think.</em>", url:"https://www.pewresearch.org/internet/2023/04/20/ai-in-hiring-and-evaluating-workers-what-americans-think/" },
+      { ref:"PrideStaff. (2026). <em>AI in hiring: How to leverage technology without losing the human touch.</em>", url:"https://www.pridestaff.com/wp-content/uploads/2026/01/AI-in-Hiring-How-to-Leaverage-Technology-Without-Losing-the-Human-Touch.pdf" },
+      { ref:"Soleimani, M., Intezari, A., &amp; Pauleen, D. J. (2025). Mitigating cognitive biases in developing AI-assisted recruitment systems: A knowledge-sharing approach. <em>The International Journal of Human Resource Management, 18</em>(1), 1–18." },
+      { ref:"Talent Insight Group. (n.d.). <em>The role of AI in talent acquisition.</em>", url:"https://www.talentinsightgroup.co.uk/hubfs/Downloads/ai-in-ta/The_Role_of_AI_in_Talent_Acquisition.pdf" },
+      { ref:"Wiles, E., et al. (2025). Algorithmic writing assistance on jobseekers' resumes increases hires. <em>Management Science.</em>", url:"https://pubsonline.informs.org/doi/10.1287/mnsc.2024.04528" },
+      { ref:"Wilson, K., &amp; Caliskan, A. (2025). <em>Gender, race, and intersectional bias in AI resume screening via language model retrieval.</em> Brookings.", url:"https://www.brookings.edu/articles/gender-race-and-intersectional-bias-in-ai-resume-screening-via-language-model-retrieval/" },
+    ]},
+    { name:"勞動權益、監控、職安與勞資對話", items:[
+      { ref:"Abraha, H. (2023). Regulating algorithmic employment decisions through data protection law. <em>European Labour Law Journal, 14</em>(2), 172–191." },
+      { ref:"Doellgast, V., Appalla, S., Ginzburg, D., Kim, J., &amp; Thian, W. L. (2025). <em>Global case studies of social dialogue on AI and algorithmic management</em> (ILO Working Paper No. 144). International Labour Organization.", url:"https://doi.org/10.54394/VOQE4924" },
+      { ref:"Fisher, E., Flynn, M. A., Pratap, P., &amp; Vietas, J. A. (2023). Occupational safety and health equity impacts of artificial intelligence: A scoping review. <em>International Journal of Environmental Research and Public Health, 20</em>(13), 6221." },
+      { ref:"Oluwasheyi, L. M. (2026). Artificial intelligence and employment law: Balancing algorithmic hiring, workplace surveillance, and labor rights. <em>Journal of Advanced Research in Artificial Intelligence &amp; Its Applications, 3</em>(1), 1–8." },
+      { ref:"Parent-Rocheleau, X., &amp; Parker, S. K. (2022). Algorithms as work designers: How algorithmic management influences the design of jobs. <em>Human Resource Management Review, 32</em>(3), Article 100838." },
+    ]},
+    { name:"AI 政策、法制與治理（國際組織與各國）", items:[
+      { ref:"Cabinet Office of Japan. (2025). <em>AI 相關技術研究開發與利用促進法〔Act on the Promotion of Research, Development and Utilization of AI-Related Technologies〕.</em>", url:"https://www8.cao.go.jp/cstp/ai/ai_act/ai_act.html" },
+      { ref:"Council of the European Union. (2026, June 29). <em>Artificial intelligence: Council gives final green light to simplify and streamline rules</em> [Press release].", url:"https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/" },
+      { ref:"Department for Work and Pensions. (2026). <em>Artificial intelligence security policy.</em> GOV.UK.", url:"https://www.gov.uk/government/publications/dwp-procurement-security-policies-and-standards/artificial-intelligence-security-policy" },
+      { ref:"Digital Agency of Japan. (2026). <em>Generative AI (GENAI).</em>", url:"https://www.digital.go.jp/en/policies/genai" },
+      { ref:"European Commission. (2026a). <em>Commission publishes Code of Practice on marking and labelling AI-generated content.</em>", url:"https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content" },
+      { ref:"European Commission. (2026b). <em>Commission starts enforcing AI Act rules and new transparency requirements (2 August).</em>", url:"https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august" },
+      { ref:"Government of California. (2026, May 21). <em>Governor Newsom signs first-of-its-kind executive order to prepare workers and businesses for potential AI disruption</em> [Press release].", url:"https://www.gov.ca.gov/2026/05/21/governor-newsom-signs-first-of-its-kind-executive-order-to-prepare-workers-and-businesses-for-potential-ai-disruption/" },
+      { ref:"Infocomm Media Development Authority. (2026). <em>New Model AI Governance Framework for Agentic AI.</em>", url:"https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/press-releases/2026/new-model-ai-governance-framework-for-agentic-ai" },
+      { ref:"Ministry of Education Singapore. (2026). <em>Artificial intelligence in education.</em>", url:"https://www.moe.gov.sg/education-in-sg/educational-technology-journey/edtech-masterplan/artificial-intelligence-in-education" },
+      { ref:"Ministry of Science and ICT. (2024). <em>Framework Act on the Development of Artificial Intelligence and Establishment of a Foundation for Trust〔韓國 AI 基本法〕.</em>", url:"https://www.msit.go.kr/eng/bbs/view.do?sCode=eng&mId=4&mPid=2&bbsSeqNo=42&nttSeqNo=1071" },
+      { ref:"Ministry of Science and ICT. (2026). <em>2026 下半年工作計畫〔MSIT/KASA report〕.</em>", url:"https://www.msit.go.kr/eng/bbs/view.do?sCode=eng&mId=4&mPid=2&bbsSeqNo=42&nttSeqNo=1284" },
+      { ref:"Personal Data Protection Commission. (2026). <em>Public consultation on the proposed advisory guidelines on use of personal data in generative AI.</em>", url:"https://www.pdpc.gov.sg/organisations/regulations-decisions/public-consultations/public-consultation-on-the-proposed-advisory-guidelines-on-use-of-personal-data-in-generative-ai" },
+      { ref:"UK Government. (2026). <em>Introducing the AI Economics Institute.</em> GOV.UK.", url:"https://www.gov.uk/government/publications/introducing-the-ai-economics-institute/introducing-the-ai-economics-institute" },
+    ]},
+    { name:"勞動市場影響、經濟指標與調查", items:[
+      { ref:"Anthropic. (2026f). <em>Anthropic Economic Index.</em>", url:"https://www.anthropic.com/economic-index" },
+      { ref:"Anthropic. (2026g). <em>Anthropic Economic Index: June 2026 report (Cadences).</em>", url:"https://www.anthropic.com/research/economic-index-june-2026-report" },
+      { ref:"Anthropic. (2026h). <em>Reviewing the evidence on worker retraining programs.</em>", url:"https://www.anthropic.com/research/reviewing-the-evidence-on-worker-retraining-programs" },
+      { ref:"Brynjolfsson, E., Chandar, B., &amp; Chen, R. (2025). <em>Canaries in the coal mine? Six facts about the recent employment effects of artificial intelligence.</em> Stanford Digital Economy Lab.", url:"https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/" },
+      { ref:"Chatterji, A., Cunningham, T., Deming, D. J., Hitzig, Z., Johnston, D., Richmond, A. M., Ong, C., Shan, C. Y., &amp; Wadman, K. (2026). <em>OpenAI Signals v2.0</em> [Data dictionary]. OpenAI.", url:"https://cdn.openai.com/signals/data-dictionary.pdf" },
+      { ref:"Eloundou, T., Manning, S., Mishkin, P., &amp; Rock, D. (2024). GPTs are GPTs: Labor market impact potential of LLMs. <em>Science, 384</em>(6702), 1306–1308." },
+      { ref:"European Training Foundation. (2026). <em>The changing landscape of skills in the age of AI.</em>", url:"https://www.ilo.org/publications/changing-landscape-skills-age-ai" },
+      { ref:"Google. (2026d). <em>Understanding the AI economy.</em>", url:"https://blog.google/innovation-and-ai/technology/research/understanding-the-ai-economy/" },
+      { ref:"International Labour Organization. (2026a). <em>A moment of choice: Harnessing artificial intelligence for decent work</em> (Report of the Director-General). International Labour Organization." },
+      { ref:"International Labour Organization. (2026b). <em>How to measure the economy-wide impact of AI.</em>", url:"https://www.ilo.org/resource/article/how-measure-economy-wide-impact-ai" },
+      { ref:"International Labour Organization. (2026c). <em>The impact of generative AI on jobs, productivity and work organization: A review of the empirical evidence.</em>", url:"https://www.ilo.org/publications/impact-genai-jobs-productivity-and-work-organization-review-empirical" },
+      { ref:"International Labour Organization. (2026d). <em>Old skills, new technologies.</em>", url:"https://www.ilo.org/resource/article/old-skills-new-technologies" },
+      { ref:"Lane, M., Williams, M., &amp; Broecke, S. (2023). <em>The impact of AI on the workplace: Main findings from the OECD AI surveys of employers and workers</em> (OECD Social, Employment and Migration Working Papers). OECD Publishing." },
+      { ref:"Milanez, A., Lemmens, A., &amp; Ruggiu, C. (2025). <em>Algorithmic management in the workplace: New evidence from an OECD employer survey</em> (OECD Artificial Intelligence Papers No. 31). OECD Publishing.", url:"https://doi.org/10.1787/287c13c4-en" },
+      { ref:"Ministry of Trade and Industry Singapore. (2026). <em>Measuring firm-level artificial intelligence use and its effects on firm performance and employment in Singapore.</em>", url:"https://www.mti.gov.sg/resources/economic-survey-of-singapore/economic-survey-of-singapore-and-feature-articles/measuring-firm-level-artificial-intelligence-use-and-its-effects-on-firm-performance-and-employment-in-singapore/" },
+      { ref:"OECD. (2023). <em>OECD employment outlook 2023: Artificial intelligence and the labour market.</em> OECD Publishing.", url:"https://doi.org/10.1787/08785bba-en" },
+      { ref:"OECD, &amp; Korea Labor Institute. (2025). <em>Artificial intelligence and the labour market in Korea.</em> OECD Publishing.", url:"https://doi.org/10.1787/68ab1a5a-en" },
+      { ref:"OpenAI. (2026g). <em>Enterprise Signals.</em>", url:"https://openai.com/signals/enterprise-data/" },
+      { ref:"OpenAI. (2026h). <em>Signals 個人資料〔Signals data〕.</em>", url:"https://openai.com/zh-Hant/signals/data/" },
+      { ref:"PwC. (2026). <em>AI jobs barometer.</em>", url:"https://www.pwc.com/gx/en/services/ai/ai-jobs-barometer.html" },
+      { ref:"World Bank, &amp; International Labour Organization. (2026). <em>駕馭 AI 時代：對波蘭經濟的意涵〔Navigating the AI era: Implications for Poland's economy〕.</em>", url:"https://documents.shihang.org/zh/publication/documents-reports/documentdetail/099061826172092709" },
+    ]},
+  ]},
+
+  { id:"case", num:"參", title:"司法與爭訟案例", themes:[
+    { name:"新聞與資料庫來源", items:[
+      { ref:"Business Insider. (2026, July). <em>Meta faces lawsuit over AI-driven layoffs targeting leave-takers.</em>", url:"https://www.businessinsider.com/meta-faces-lawsuit-over-ai-driven-layoffs-targeting-leave-takers-2026-7" },
+      { ref:"Eurofound. (n.d.). <em>Amsterdam Court of Appeal rules Uber violated data protection rights.</em>", url:"https://apps.eurofound.europa.eu/platformeconomydb/amsterdam-court-of-appeal-rules-uber-violated-data-protection-rights-110150" },
+      { ref:"Human Resources Director. (2026). <em>24-year IBM veteran sues, says algorithm blocked his rehire at 48 (Swanson v. IBM).</em>", url:"https://www.hcamag.com/us/news/general/24-year-ibm-veteran-sues-says-algorithm-blocked-his-rehire-at-48/576441" },
+      { ref:"Japan Metal Manufacturing Information &amp; Telecommunications Union — IBM Branch. (2024, August). <em>〔IBM 相關工會聲明〕.</em>", url:"https://www.jmitu-ibm.org/2024/08/9302.html" },
+      { ref:"Legal Clarity. (n.d.). <em>Workday lawsuit: AI hiring discrimination case and rulings.</em>", url:"https://legalclarity.org/workday-lawsuit-ai-hiring-discrimination-case-and-rulings/" },
+      { ref:"MIT Technology Review. (2019, April 26). <em>Amazon's system for tracking its warehouse workers can automatically fire them.</em>", url:"https://www.technologyreview.com/2019/04/26/1021/amazons-system-for-tracking-its-warehouse-workers-can-automatically-fire-them/" },
+      { ref:"Staffing Industry Analysts. (n.d.). <em>Singapore's DBS sees 4,000 temp jobs cut as AI replaces roles.</em>", url:"https://www.staffingindustry.com/news/global-daily-news/singapores-dbs-sees-4000-temp-jobs-cut-as-ai-replaces-roles" },
+      { ref:"Tech Policy Press. (2026). <em>Meta's worker surveillance tests EU rules on AI and labor.</em>", url:"https://www.techpolicy.press/metas-worker-surveillance-tests-eu-rules-on-ai-and-labor/" },
+      { ref:"Tech Times. (2026, July 1). <em>Colorado AI law reset: Discrimination duty dropped, disclosure takes its place.</em>", url:"https://www.techtimes.com/articles/319420/20260701/colorado-ai-law-reset-discrimination-duty-dropped-disclosure-takes-its-place.htm" },
+      { ref:"The Japan Times. (2026, July 7). <em>Japan sets up new AI council.</em>", url:"https://www.japantimes.co.jp/news/2026/07/07/japan/ai-new-council/" },
+      { ref:"White House. (2026, June). <em>Promoting advanced artificial intelligence innovation and security</em> [Presidential action].", url:"https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/" },
+    ]},
+  ]},
+];
+
+const listEl = document.getElementById("list");
+const emptyEl = document.getElementById("empty");
+const qEl = document.getElementById("q");
+
+// counts
+let zh=0,en=0,cs=0;
+GROUPS.forEach(g=>{ let n=0; g.themes.forEach(t=>n+=t.items.length);
+  if(g.id==="zh")zh=n; else if(g.id==="en")en=n; else cs=n; });
+document.getElementById("total").textContent = zh+en+cs;
+document.getElementById("zh-count").textContent = zh;
+document.getElementById("en-count").textContent = en;
+document.getElementById("case-count").textContent = cs;
+
+const OPEN_SVG = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>';
+
+function render(){
+  listEl.innerHTML = "";
+  GROUPS.forEach(g=>{
+    const groupWrap = document.createElement("section");
+    groupWrap.className = "group";
+    groupWrap.dataset.group = g.id;
+
+    const head = document.createElement("div");
+    head.className = "group-head";
+    head.innerHTML = `<span class="group-num">${g.num}</span><h2 class="group-title">${g.title}</h2>`;
+    groupWrap.appendChild(head);
+
+    g.themes.forEach(t=>{
+      const th = document.createElement("div");
+      th.className = "theme";
+      th.innerHTML = `<h3 class="theme-title">${t.name}<span class="theme-count">${t.items.length}</span></h3>`;
+      const ol = document.createElement("ol");
+      ol.className = "reflist";
+      t.items.forEach(it=>{
+        const searchText = (it.ref + " " + (it.url||"")).replace(/<[^>]+>/g," ").toLowerCase();
+        let node;
+        if(it.url){
+          node = document.createElement("a");
+          node.href = it.url;
+          node.target = "_blank";
+          node.rel = "noopener";
+          node.innerHTML = `<span class="src">${it.ref}</span><span class="open">開啟來源 ${OPEN_SVG}</span>`;
+        } else {
+          node = document.createElement("div");
+          node.innerHTML = `<span class="src">${it.ref}</span><span class="nolink">無線上連結</span>`;
+        }
+        node.className = "ref";
+        node.dataset.text = searchText;
+        node.dataset.group = g.id;
+        ol.appendChild(node);
+      });
+      th.appendChild(ol);
+      groupWrap.appendChild(th);
+    });
+    listEl.appendChild(groupWrap);
+  });
+}
+
+let activeFilter = "all";
+function applyFilter(){
+  const q = qEl.value.trim().toLowerCase();
+  let visible = 0;
+  document.querySelectorAll(".group").forEach(gr=>{
+    const groupId = gr.dataset.group;
+    const groupMatch = (activeFilter==="all" || activeFilter===groupId);
+    let groupVisible = 0;
+    gr.querySelectorAll(".theme").forEach(th=>{
+      let themeVisible = 0;
+      th.querySelectorAll(".ref").forEach(r=>{
+        const textMatch = !q || r.dataset.text.includes(q);
+        const show = groupMatch && textMatch;
+        r.style.display = show ? "" : "none";
+        if(show){themeVisible++;groupVisible++;visible++;}
+      });
+      th.style.display = themeVisible ? "" : "none";
+    });
+    gr.style.display = groupVisible ? "" : "none";
+  });
+  emptyEl.classList.toggle("show", visible===0);
+}
+
+document.querySelectorAll(".chip").forEach(chip=>{
+  chip.addEventListener("click",()=>{
+    document.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed","false"));
+    chip.setAttribute("aria-pressed","true");
+    activeFilter = chip.dataset.filter;
+    applyFilter();
+  });
+});
+qEl.addEventListener("input", applyFilter);
+
+render();
+applyFilter();
+</script>
+</body>
+</html>
